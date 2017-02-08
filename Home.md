@@ -1,0 +1,3 @@
+Welcome to the MobTotems wiki!
+
+Content to come...
